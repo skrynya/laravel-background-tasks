@@ -1,0 +1,66 @@
+{
+    "name": "skrynya/laravel-background-tasks",
+    "description": "Declarative Laravel background tasks, execution history, progress and scoped APIs.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Serhii Nekhaienko",
+            "email": "serhii.nekhaienko@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "dragonmantank/cron-expression": "^3.4",
+        "illuminate/auth": "^13.0",
+        "illuminate/bus": "^13.0",
+        "illuminate/console": "^13.0",
+        "illuminate/database": "^13.0",
+        "illuminate/encryption": "^13.0",
+        "illuminate/http": "^13.0",
+        "illuminate/queue": "^13.0",
+        "illuminate/routing": "^13.0",
+        "illuminate/support": "^13.0",
+        "illuminate/validation": "^13.0",
+        "rlanvin/php-rrule": "^2.6",
+        "skrynya/laravel-form-schema": "^2026.12.1",
+        "skrynya/laravel-id-generator": "^2026.12.1",
+        "skrynya/laravel-json-extra": "^2026.12.1"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.27",
+        "orchestra/testbench": "^11.0",
+        "pestphp/pest": "^4.7.8 || ^5.4"
+    },
+    "suggest": {
+        "skrynya/laravel-permissions": "Install ^2026.12.2 for automatic task permission discovery via PermissionSource."
+    },
+    "autoload": {
+        "psr-4": {
+            "Skrynya\\Laravel\\BackgroundTasks\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Skrynya\\Laravel\\BackgroundTasks\\BackgroundTasksServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "scripts": {
+        "test": "pest",
+        "format": "pint"
+    }
+}
